@@ -1,0 +1,10 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pytest==8.3.3
+
+# Add these as you wire up real integrations in later phases:
+# langgraph           # multi-agent orchestration
+# openai / anthropic  # LLM client for intent classification & language generation
+# redis               # session state for multi-instance deployment
+# requests            # for calling WhatsApp Business API / Bhashini / etc.
